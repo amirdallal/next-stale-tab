@@ -1,0 +1,1296 @@
+{
+ "suite": "ordinary",
+ "browser": "webkit 27.2",
+ "date": "2026-12-31T03:30:11.769Z",
+ "node": "v22.21.0",
+ "os": "win32",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "setup": "n16-webpack",
+ "next": "16.5.3",
+ "bundler": "webpack",
+ "runs": [
+  {
+   "id": "O1",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Something broke here.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Error: The lamp went out"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O1",
+   "ok": true
+  },
+  {
+   "id": "O2",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: Could not connect to server"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "TypeError: Load failed",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "fetch",
+      "method": "GET",
+      "path": "/nothing-listens-here",
+      "status": "Could not connect to server"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O2",
+   "ok": true
+  },
+  {
+   "id": "O3",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/faults",
+      "status": 500
+     }
+    ],
+    "traffic": [
+     "500 action /faults"
+    ]
+   },
+   "case": "O3",
+   "ok": true
+  },
+  {
+   "id": "O4a",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: WebKit encountered an internal error"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:865)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": "WebKit encountered an internal error"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O4a",
+   "ok": true
+  },
+  {
+   "id": "O4b",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: WebKit encountered an internal error"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "TypeError: Load failed",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/968-e064cd14796f150a.js:31:119067)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/faults",
+      "status": "WebKit encountered an internal error"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O4b",
+   "ok": true
+  },
+  {
+   "id": "O5a",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "TypeError",
+      "message": "e[o] is not a function",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1076)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O5a",
+   "ok": true
+  },
+  {
+   "id": "O5b",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'call')",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1161)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O5b",
+   "ok": true
+  },
+  {
+   "id": "O6",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: Could not connect to server"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/widget.js",
+      "status": "Could not connect to server"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O6",
+   "ok": true
+  },
+  {
+   "id": "O7",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/shelves",
+    "text": "Lantern Library Shift scratchpad Shelves Shelf A",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 rsc /shelves?_rsc=34cU5H_wZ71pwVRE",
+     "200 rsc /members?_rsc=34cU5H_wZ71pwVRE",
+     "200 script /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 script /_next/static/chunks/app/members/page-64eb996b175b2e79.js"
+    ]
+   },
+   "case": "O7",
+   "ok": true
+  },
+  {
+   "id": "O8a",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/not-in-any-release.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/not-in-any-release.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /not-in-any-release.js"
+    ]
+   },
+   "case": "O8a",
+   "ok": true
+  },
+  {
+   "id": "O8b",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:865)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js",
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js",
+     "200 fetch /_next/static/chunks/app/faults/page-c252325cecbd4e17.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js"
+    ]
+   },
+   "case": "O8b",
+   "ok": true
+  },
+  {
+   "id": "O9",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:865)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": "Blocked by Web Inspector"
+     }
+    ],
+    "traffic": [
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/app/faults/page-c252325cecbd4e17.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js"
+    ]
+   },
+   "case": "O9",
+   "ok": true
+  },
+  {
+   "id": "O10",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Label export: the module factory is not available on Sundays",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1488)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O10",
+   "ok": true
+  },
+  {
+   "id": "O11",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "mixed",
+     "rule": "mixed-turbopack",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Module 7 was instantiated because it was required from module 9, but the module factory is not available.",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1622)"
+     }
+    ],
+    "requests": [],
+    "traffic": [
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js",
+     "200 fetch /_next/static/chunks/app/faults/page-c252325cecbd4e17.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js"
+    ]
+   },
+   "case": "O11",
+   "ok": true
+  },
+  {
+   "id": "O12",
+   "config": "plain",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Invalid menu command",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1719)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O12",
+   "ok": true
+  },
+  {
+   "id": "O1",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Something broke here.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Error: The lamp went out"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O1",
+   "ok": true
+  },
+  {
+   "id": "O2",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: Could not connect to server"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "TypeError: Load failed",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "fetch",
+      "method": "GET",
+      "path": "/nothing-listens-here",
+      "status": "Could not connect to server"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O2",
+   "ok": true
+  },
+  {
+   "id": "O3",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "Error: Minified React error #441; visit https://react.dev/errors/441 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/faults",
+      "status": 500
+     }
+    ],
+    "traffic": [
+     "500 action /faults"
+    ]
+   },
+   "case": "O3",
+   "ok": true
+  },
+  {
+   "id": "O4a",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: WebKit encountered an internal error"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:515)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": "WebKit encountered an internal error"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O4a",
+   "ok": true
+  },
+  {
+   "id": "O4b",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: WebKit encountered an internal error"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "TypeError: Load failed",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1:31:119112)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/faults",
+      "status": "WebKit encountered an internal error"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O4b",
+   "ok": true
+  },
+  {
+   "id": "O5a",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "TypeError",
+      "message": "e[o] is not a function",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:726)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O5a",
+   "ok": true
+  },
+  {
+   "id": "O5b",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "TypeError",
+      "message": "Cannot read properties of undefined (reading 'call')",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:811)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O5b",
+   "ok": true
+  },
+  {
+   "id": "O6",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: Could not connect to server"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/widget.js",
+      "status": "Could not connect to server"
+     }
+    ],
+    "traffic": []
+   },
+   "case": "O6",
+   "ok": true
+  },
+  {
+   "id": "O7",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/shelves",
+    "text": "Lantern Library Shift scratchpad Shelves Shelf A",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 rsc /members?_rsc=34cU5H_wZ71pwVRE",
+     "200 rsc /shelves?_rsc=34cU5H_wZ71pwVRE",
+     "200 script /_next/static/chunks/app/members/page-64eb996b175b2e79.js?dpl=lantern-1",
+     "200 script /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1"
+    ]
+   },
+   "case": "O7",
+   "ok": true
+  },
+  {
+   "id": "O8a",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/not-in-any-release.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/not-in-any-release.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /not-in-any-release.js"
+    ]
+   },
+   "case": "O8a",
+   "ok": true
+  },
+  {
+   "id": "O8b",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:515)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js?dpl=lantern-1"
+    ]
+   },
+   "case": "O8b",
+   "ok": true
+  },
+  {
+   "id": "O9",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4343/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1)",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:515)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": "Blocked by Web Inspector"
+     }
+    ],
+    "traffic": [
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1"
+    ]
+   },
+   "case": "O9",
+   "ok": true
+  },
+  {
+   "id": "O10",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Label export: the module factory is not available on Sundays",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:1138)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O10",
+   "ok": true
+  },
+  {
+   "id": "O11",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [
+    {
+     "kind": "mixed",
+     "rule": "mixed-turbopack",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 9,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Module 7 was instantiated because it was required from module 9, but the module factory is not available.",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:1272)"
+     }
+    ],
+    "requests": [],
+    "traffic": [
+     "200 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/error-e58e4dc0bf71c961.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1"
+    ]
+   },
+   "case": "O11",
+   "ok": true
+  },
+  {
+   "id": "O12",
+   "config": "pinned",
+   "run": 1,
+   "clicked": true,
+   "decisions": [],
+   "reloads": 0,
+   "message": false,
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Invalid menu command",
+      "frame": "at unknown (http://127.0.0.1:4343/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:1369)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "case": "O12",
+   "ok": true
+  }
+ ]
+}

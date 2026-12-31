@@ -1,0 +1,69 @@
+{
+  "name": "next-stale-tab",
+  "version": "0.1.0",
+  "description": "For self-hosted Next.js apps: when a deploy breaks an open tab, this reloads it once, and waits when it sees text on the page. Wrap a form's action to keep a failed form's text.",
+  "keywords": [
+    "nextjs",
+    "app-router",
+    "server-actions",
+    "chunkloaderror",
+    "version-skew",
+    "deploy",
+    "self-hosted",
+    "react"
+  ],
+  "license": "MIT",
+  "author": "Amir Dallal",
+  "homepage": "https://github.com/amirdallal/next-stale-tab#readme",
+  "bugs": {
+    "url": "https://github.com/amirdallal/next-stale-tab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amirdallal/next-stale-tab.git"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "sideEffects": [
+    "./dist/react.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node node_modules/typescript/lib/tsc.js --noEmit",
+    "test": "npm run build && node test/unit/run.mjs",
+    "test:mutation": "node test/unit/mutation.mjs",
+    "test:matrix": "node test/matrix/all.mjs",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "next": "^15.5.31 || ^16.5.3",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "jsdom": "29.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "7.1.2"
+  }
+}

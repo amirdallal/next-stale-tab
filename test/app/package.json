@@ -1,0 +1,11 @@
+{
+  "name": "lantern-library-scratch",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Scratch app for the browser tests. The runner swaps only the next version for the Next 15 setups.",
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

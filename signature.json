@@ -1,0 +1,5 @@
+{"name":"next-stale-tab","tagline":"You deployed. What about the tab already open?",
+ "subline":"A small recovery library for self-hosted Next.js apps.",
+ "before":{"title":"Deploys break open tabs","lines":["Tab still runs the old version","A click asks for code now gone","They see an error, or nothing"]},
+ "tool":{"title":"Notices, reloads once","lines":["Sees the error a deploy causes","Checks the old version is gone","Reloads the tab one time"]},
+ "after":{"title":"The visitor carries on","lines":["Now on the new version","Waits if it sees typed text","Other errors are left alone"]}}

@@ -1,0 +1,302 @@
+{
+ "suite": "text",
+ "browser": "chromium 161.0.8219.4",
+ "date": "2026-12-31T03:17:33.134Z",
+ "node": "v22.21.0",
+ "os": "win32",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "runs": [
+  {
+   "what": "nothing touched",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "an input",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a textarea",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a password",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "typed, then deleted",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "a field the server filled, edited",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a rich text box",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a rich editor that cancels the edit and draws it itself",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a ticked box",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a box ticked and unticked",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "a slider, moved",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a choice in a list",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a form that was reset",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "a field inside an open web component",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a field inside a closed web component",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a field the app says is not worth keeping",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "something the app marks as unsaved",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "something the app marks as saved",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "text whose field was drawn again",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "text whose field is gone",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "a letter in a number field",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "typed before the start, the default kept in step",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a rich text box typed in before the start",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled by the page, a key before the start",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "the same, and the app says it is not worth keeping",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "filled by the page, only a click before the start",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "typed at the very moment of the start",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled before the first key",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "filled after the first key",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled after the first key, read-only",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled after the first key, disabled",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled after the first key, not displayed",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled after the first key, type=\"hidden\"",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "an editor filled after the first key",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "filled after typing only where the app said it is not worth keeping",
+   "expected": false,
+   "limit": false,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "typed text drawn again in other letters",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "a password drawn again",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "an editor drawn again",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "the 101st text drawn again",
+   "expected": true,
+   "limit": false,
+   "held": true,
+   "ok": true
+  },
+  {
+   "what": "text in an iframe",
+   "expected": false,
+   "limit": true,
+   "held": false,
+   "ok": true
+  },
+  {
+   "what": "text in a closed shadow root on a plain element",
+   "expected": false,
+   "limit": true,
+   "held": false,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "suite": "signals",
+ "browser": "webkit 27.2",
+ "date": "2026-12-31T03:27:20.544Z",
+ "node": "v22.21.0",
+ "os": "win32",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "runs": [
+  {
+   "what": "a page opened by its address",
+   "expected": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "the script that is there and the one that is not (webkit)",
+   "expected": {
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "after a click",
+   "expected": {
+    "type": "navigate",
+    "typed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "after a key nobody listens to",
+   "expected": {
+    "type": "navigate",
+    "typed": [
+     1,
+     1,
+     1
+    ]
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     1,
+     1,
+     1
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "at the key itself (webkit)",
+   "expected": {
+    "atKey": 0
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     1,
+     1,
+     1
+    ],
+    "touched": false,
+    "atKey": 0,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "after location.reload()",
+   "expected": {
+    "type": "reload",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "got": {
+    "type": "reload",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "after a key, then location.reload()",
+   "expected": {
+    "type": "reload",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "got": {
+    "type": "reload",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  },
+  {
+   "what": "after a reload, then a link",
+   "expected": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ]
+   },
+   "got": {
+    "type": "navigate",
+    "young": true,
+    "typed": [
+     0,
+     0,
+     0
+    ],
+    "touched": false,
+    "atKey": null,
+    "scripts": {
+     "/gone.js": null,
+     "/there.js": null
+    }
+   },
+   "ok": true
+  }
+ ]
+}

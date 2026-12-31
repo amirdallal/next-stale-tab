@@ -1,0 +1,3647 @@
+{
+ "suite": "library",
+ "browser": "webkit 27.2",
+ "date": "2026-12-31T03:28:24.326Z",
+ "node": "v22.21.0",
+ "os": "win32",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "setup": "n16-webpack",
+ "next": "16.5.3",
+ "bundler": "webpack",
+ "runs": [
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658563"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2330)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658669"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658570"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"00e89b77891aad0af1d9b7497cf9615723afee89e9\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2438)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 5
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658711"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "404 fetch /_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 document /desk",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 5
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658715"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/408.4127d250d48739db.js)",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2630)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "404 fetch /_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 document /desk",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2330)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658220"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"00e89b77891aad0af1d9b7497cf9615723afee89e9\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2438)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 5
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658176"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "404 fetch /_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/app/desk/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "unsaved",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 5
+     },
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/408.4127d250d48739db.js)",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-3d7291fd22757c94.js:1:2630)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "404 fetch /_next/static/chunks/app/desk/page-3d7291fd22757c94.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/bare",
+    "text": "Lantern Library Shift scratchpad Back desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658706"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /bare",
+     "200 document /bare",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/bare/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 rsc /shelves?_rsc=4cF-oJ7fgsq3TSt4",
+     "200 rsc /shelves?_rsc=MrMIBv2uV9cW5WJJ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 10,
+      "missing": 5
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/bare",
+    "text": "Lantern Library Shift scratchpad Back desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658713"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/bare/page-3d7291fd22757c94.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js",
+     "200 fetch /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "404 fetch /_next/static/chunks/app/bare/page-3d7291fd22757c94.js",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js",
+     "200 document /bare",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/bare/page-482b208963fd7557.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 rsc /shelves?_rsc=4cF-oJ7fgsq3TSt4",
+     "200 rsc /shelves?_rsc=MrMIBv2uV9cW5WJJ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+wrapped",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/wrapped",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Note for the next shiftSave noteNot savedShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/wrapped",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /wrapped"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+wrapped-plain",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/wrapped-plain",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Save noteShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/wrapped-plain",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /wrapped-plain"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+two-forms",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/two-forms",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Save bothShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/two-forms",
+      "status": 409
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/two-forms",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /two-forms",
+     "409 action /two-forms"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+marked-unsaved",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/marks",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload One line drawnSearch Quick save Nothing yet Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/marks/page-1df90f7e254eb2b3.js:1:1144)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/marks",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /marks"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click+marked-saved",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": [
+      "search"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/marks",
+    "text": "Lantern Library Shift scratchpad DrawSearch Quick save Nothing yet Shelves",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658101"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#search",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/marks/page-1df90f7e254eb2b3.js:1:1144)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/marks",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /marks",
+     "200 document /marks",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/app/marks/page-9a594c484375ceb0.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click+pre-filled",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/record",
+    "text": "Lantern Library Shift scratchpad Title Find OpenQuick save Nothing yet Shelves",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658589"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/record/page-d1a092518da996af.js:1:1311)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/record",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /record",
+     "200 document /record",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/app/record/page-727791c26a81881f.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+pre-filled+unsure",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/record",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Title Title OpenQuick save Nothing yet Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"6056cc945e6ef53be2a4287133c66d097c62aee19c\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/record/page-d1a092518da996af.js:1:1311)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/record",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /record"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Nothing stamped",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687658703"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"4045b1b238b2128f6cc1f78d4d05cd159c82ea016e\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/app/stamps/error-f9718dab6fdedab1.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "left alone",
+   "ok": true,
+   "case": "O10+after-deploy",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Label export: the module factory is not available on Sundays",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/faults/page-c252325cecbd4e17.js:1:1488)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Nothing stamped",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687672404"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"4045b1b238b2128f6cc1f78d4d05cd159c82ea016e\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-07ba855e31da1ea1.js",
+     "200 script /_next/static/chunks/main-app-7f8881f0d150e9d0.js",
+     "200 script /_next/static/chunks/app/layout-5769a52a98672649.js",
+     "200 script /_next/static/chunks/app/stamps/error-f9718dab6fdedab1.js",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js",
+     "200 script /_next/static/chunks/968-e064cd14796f150a.js",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-server-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "layout-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#layout-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"4045b1b238b2128f6cc1f78d4d05cd159c82ea016e\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /stamps"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "1"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688647"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1:1:5139)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688771"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "mixed",
+     "rule": "mixed-webpack",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688915"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "TypeError: l[e] is not a function. (In 'l[e](r,r.exports,d)', 'l[e]' is undefined)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "200 action /desk",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688802"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688686"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1)",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1:1:5439)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 document /desk",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1:1:5139)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688477"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /desk",
+     "200 document /desk",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "mixed",
+     "rule": "mixed-webpack",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688718"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "TypeError: l[e] is not a function. (In 'l[e](r,r.exports,d)', 'l[e]' is undefined)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "200 action /desk",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 document /desk",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688501"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 document /desk",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/desk/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4IS_zlab5wP-YdqV",
+     "200 rsc /shelves?_rsc=opUfPl9_3GyIAnmQ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "unsaved",
+     "check": {
+      "gone": true,
+      "asked": 11,
+      "missing": 6
+     },
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 408 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1)",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1:1:5439)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/408.4127d250d48739db.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/desk/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/desk/error-9307abb216c1d30b.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/bare",
+    "text": "Lantern Library Shift scratchpad Back desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688728"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /bare",
+     "200 document /bare",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/bare/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4cF-oJ7fgsq3TSt4",
+     "200 rsc /shelves?_rsc=MrMIBv2uV9cW5WJJ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 10,
+      "missing": 6
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/bare",
+    "text": "Lantern Library Shift scratchpad Back desk Opening hours Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688811"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 530 failed.\n(error: http://127.0.0.1:4342/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/bare/page-858b97d22c35f0c0.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/530.c8359090d71ffd43.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/shelves/page-c7381e48a2e98319.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/968-33cd1ce34f06e2ef.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/bare/page-858b97d22c35f0c0.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-1",
+     "200 document /bare",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/466-46220a3670d1a0dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/bare/page-fd732ae35515ed1f.js?dpl=lantern-2",
+     "200 rsc /shelves?_rsc=4cF-oJ7fgsq3TSt4",
+     "200 rsc /shelves?_rsc=MrMIBv2uV9cW5WJJ",
+     "200 script /_next/static/chunks/app/shelves/page-3412ee276e83a60d.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+wrapped",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/wrapped",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Note for the next shiftSave noteNot savedShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/wrapped",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /wrapped"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+wrapped-plain",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/wrapped-plain",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Save noteShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/wrapped-plain",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /wrapped-plain"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-form+text+two-forms",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "page-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/two-forms",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Save bothShelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/two-forms",
+      "status": 409
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/two-forms",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /two-forms",
+     "409 action /two-forms"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+marked-unsaved",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/marks",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload One line drawnSearch Quick save Nothing yet Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/marks/page-45c95ecc4d061235.js?dpl=lantern-1:1:1144)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/marks",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /marks"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click+marked-saved",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": [
+      "search"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/marks",
+    "text": "Lantern Library Shift scratchpad DrawSearch Quick save Nothing yet Shelves",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688369"
+     ]
+    ],
+    "documents": 1,
+    "draft": {
+     "where": "#search",
+     "atEnd": "",
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/marks/page-45c95ecc4d061235.js?dpl=lantern-1:1:1144)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/marks",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /marks",
+     "200 document /marks",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/marks/page-7fb90380dba8d8cb.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-click+pre-filled",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/record",
+    "text": "Lantern Library Shift scratchpad Title Find OpenQuick save Nothing yet Shelves",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687688605"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/record/page-c2eec5836c265e6f.js?dpl=lantern-1:1:1311)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/record",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /record",
+     "200 document /record",
+     "200 script /_next/static/chunks/app/layout-345a388d5931128b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/968-cd76a1df5d871e9b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-9e06ddb99faf551d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/record/page-811dd6c84a203d8f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-40a94c82943c745f.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-2"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-click+pre-filled+unsure",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/record",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Title Title OpenQuick save Nothing yet Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "UnrecognizedActionError: Server Action \"60f8c79a4cb0bbb181f126cc4a66fc5a7d5752eafb\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/record/page-c2eec5836c265e6f.js?dpl=lantern-1:1:1311)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/record",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /record"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "2"
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "works",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": true,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Stamped 12",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "left alone",
+   "ok": true,
+   "case": "O10+after-deploy",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/faults",
+    "text": "Lantern Library Shift scratchpad Back room O1O2O3O4aO4bO5aO5bO6O7O8aO8bO9O10O11O12",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [
+     {
+      "name": "Error",
+      "message": "Label export: the module factory is not available on Sundays",
+      "frame": "at unknown (http://127.0.0.1:4342/_next/static/chunks/app/faults/page-edf91bce74c91626.js?dpl=lantern-1:1:1138)"
+     }
+    ],
+    "requests": [],
+    "traffic": []
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "reloaded",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Nothing stamped",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798687701638"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"403ad09b14926e1c5dca727e15e5743a577a7dc040\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/main-app-7f8881f0d150e9d0.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/app/layout-5769a52a98672649.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/webpack-07ba855e31da1ea1.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/87c73c54-7de17313bb228ca3.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/968-9dadc1218bc0e45d.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/278-2ef66fba9021ceec.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/app/stamps/error-f9718dab6fdedab1.js?dpl=lantern-server-action",
+     "200 script /_next/static/chunks/app/global-error-429befbafbe1acdc.js?dpl=lantern-server-action"
+    ]
+   },
+   "again": true,
+   "freshText": true,
+   "documentsAtEnd": 1
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "held",
+   "ok": true,
+   "case": "A-server-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "unsaved",
+     "check": null,
+     "typedIn": [
+      "layout-draft"
+     ]
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page is from an older version. Copy your text, then reload. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "unsaved",
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#layout-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 409 (Conflict)",
+     "UnrecognizedActionError: Server Action \"403ad09b14926e1c5dca727e15e5743a577a7dc040\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 409
+     }
+    ],
+    "traffic": [
+     "409 action /stamps"
+    ]
+   },
+   "link": {
+    "clicked": true,
+    "fullLoad": true,
+    "path": "/shelves",
+    "release": "1"
+   }
+  }
+ ]
+}

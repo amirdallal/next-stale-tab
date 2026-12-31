@@ -1,0 +1,3771 @@
+{
+ "suite": "stock",
+ "browser": "chromium 161.0.8219.4",
+ "date": "2026-12-31T03:27:18.984Z",
+ "node": "v22.21.0",
+ "os": "win32",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "setup": "n15-webpack",
+ "next": "15.5.31",
+ "bundler": "webpack",
+ "runs": [
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"00362133cb9abe11deccc1bd75eb6eaa81305d1bde\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-f6da529f26dfddc5.js:1:486)\n    at http://127.0.0.1:4346/_next/static/chunks/559"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"60ee76bc754a70ac392ae3db836e6981a3e65a6b27\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "plain",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"407c74f796814936b127f950ec4539de9f77c2ca8d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "works",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": true,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Stamped 12",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "works",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": true,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Stamped 12",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 2,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "F-click",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "A-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "A-form+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/desk",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "F-click+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "TypeError: e[o] is not a function\n    at r (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:127)\n    at s (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:98293)\n    at H (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:101841)\n    at S (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:99082)\n    at lf (http://127.0.0.1:4346/_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1:1:40718)\n    at s (http://127.0.0.1:4346/_next/static/chunks/87c73c54-2412"
+    ],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /desk"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen, text lost",
+   "ok": true,
+   "case": "B-dynamic+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Something broke at the desk.",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": null,
+     "kept": false
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at f.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d7c8902c6d03ff48.js?dpl"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "the click does nothing",
+   "ok": true,
+   "case": "B-import+text",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/desk",
+    "text": "Lantern Library Shift scratchpad Front desk Note for the next shiftSave noteNot saved Quick saveRenew loanOpen slip printerLook up fineRefresh Nothing yet ShelvesMembers",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": {
+     "where": "#page-draft",
+     "atEnd": "Lamp oil is low, order more",
+     "kept": true
+    },
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-form+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/bare",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /bare"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "B-dynamic+no-error-js",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/bare",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "ChunkLoadError",
+      "message": "Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+      "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "net::ERR_ABORTED"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "works",
+   "ok": true,
+   "case": "F-server-form",
+   "clicked": true,
+   "worked": true,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Stamped 12",
+    "clientRelease": "1",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 0,
+    "console": [],
+    "uncaught": [],
+    "requests": [],
+    "traffic": [
+     "200 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  },
+  {
+   "config": "pinned",
+   "run": 3,
+   "did": "error screen",
+   "ok": true,
+   "case": "A-server-form",
+   "clicked": true,
+   "worked": false,
+   "decisions": [],
+   "seen": {
+    "path": "/stamps",
+    "text": "Application error: a client-side exception has occurred while loading 127.0.0.1 (see the browser console for more information).",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 0,
+    "draft": null,
+    "pending": 1,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "UnrecognizedActionError",
+      "message": "Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+      "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+     }
+    ],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps"
+    ]
+   },
+   "documentsAtEnd": 0
+  }
+ ]
+}

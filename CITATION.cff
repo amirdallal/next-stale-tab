@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: next-stale-tab
+abstract: "For self-hosted Next.js apps: when a deploy breaks an open tab, this reloads it once, and waits when it sees text on the page."
+authors:
+  - given-names: Amir
+    family-names: Dallal
+repository-code: "https://github.com/amirdallal/next-stale-tab"
+license: MIT
+version: 0.1.0
+# No date-released until there is a release.

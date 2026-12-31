@@ -1,0 +1,2284 @@
+{
+ "suite": "once",
+ "browser": "webkit 27.2",
+ "date": "2026-12-31T03:41:56.971Z",
+ "node": "v22.21.0",
+ "os": "linux",
+ "library": {
+  "commit": "ace6bf3d87530d47bc5e10aa03fa1dd16830615f",
+  "edited": false,
+  "packed": "8459a89c8e2654347d07f180b128c793ea29be9bd87cd18ba9f467343fc9e92a",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "setup": "n15-webpack",
+ "next": "15.5.31",
+ "bundler": "webpack",
+ "runs": [
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "guard",
+   "reloads": 1,
+   "reloadsAfter": [
+    1,
+    1
+   ],
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "stopped",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688449719"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 action /stamps"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "reloadsAfter": [
+    1,
+    1
+   ],
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "stopped",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 action /stamps"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "control",
+   "reloads": 5,
+   "reloadsAfter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "message": null,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Nothing stamped",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 5,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"401fa55846faa0a0cb48a401c59b18f1cd4b9de42b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 action /stamps",
+     "200 document /stamps",
+     "304 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 action /stamps",
+     "200 document /stamps",
+     "304 script /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "304 script /_next/static/chunks/18-855a074e612570b5.js",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 document /auto",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "guard",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688463357"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 document /auto",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "control",
+   "reloads": 1,
+   "message": null,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 document /auto",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "guard",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "This page could not update itself. Reload to try again. Reload Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688474595"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "control",
+   "reloads": 1,
+   "message": null,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js"
+    ]
+   }
+  },
+  {
+   "config": "plain",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 3
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "This page could not update itself. Reload to try again. Reload Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 script /_next/static/chunks/18-855a074e612570b5.js",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js",
+     "200 fetch /_next/static/chunks/18-855a074e612570b5.js"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "guard",
+   "reloads": 1,
+   "reloadsAfter": [
+    1,
+    1
+   ],
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "stopped",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688484602"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 action /stamps"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "reloadsAfter": [
+    1,
+    1
+   ],
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "stopped",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Something broke here. Shelves",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 action /stamps"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+two-builds",
+   "mode": "control",
+   "reloads": 5,
+   "reloadsAfter": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "message": null,
+   "decisions": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    },
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading",
+     "check": null,
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/stamps",
+    "text": "Lantern Library Shift scratchpad Stamps Stamp card Nothing stamped",
+    "clientRelease": "1",
+    "serverRelease": "1",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 5,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "UnrecognizedActionError: Server Action \"409781b7a1186292870df9d4cf37a826374e9e575f\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     },
+     {
+      "kind": "action",
+      "method": "POST",
+      "path": "/stamps",
+      "status": 404
+     }
+    ],
+    "traffic": [
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 action /stamps",
+     "200 document /stamps",
+     "200 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 action /stamps",
+     "200 document /stamps",
+     "304 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 action /stamps",
+     "200 document /stamps",
+     "304 script /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "304 script /_next/static/chunks/app/stamps/error-adbba52ed8249f58.js?dpl=lantern-1"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "200 document /auto",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "guard",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad This page could not update itself. Reload to try again. Reload Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688498155"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 document /auto",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once",
+   "mode": "control",
+   "reloads": 1,
+   "message": null,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto",
+    "text": "Lantern Library Shift scratchpad Self-serve Start Waiting Leave",
+    "clientRelease": "2",
+    "serverRelease": "2",
+    "errorScreen": false,
+    "message": null,
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "uncaught": [
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+      "frame": null
+     },
+     {
+      "name": "Unhandled Promise Rejection",
+      "message": "ChunkLoadError: Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2)",
+      "frame": null
+     }
+    ],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 document /auto",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/577.f50004e3400eb9f5.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto/page-b6624a69c5996e79.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "guard",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "This page could not update itself. Reload to try again. Reload Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [
+     [
+      "next-stale-tab:reloaded-at",
+      "1798688509247"
+     ]
+    ],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "no-stamp",
+   "reloads": 1,
+   "message": "stopped",
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "stopped",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "This page could not update itself. Reload to try again. Reload Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": "stopped",
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2"
+    ]
+   }
+  },
+  {
+   "config": "pinned",
+   "run": 1,
+   "ok": true,
+   "case": "once+error-screen",
+   "mode": "control",
+   "reloads": 1,
+   "message": null,
+   "decisions": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading",
+     "check": {
+      "gone": true,
+      "asked": 8,
+      "missing": 4
+     },
+     "typedIn": []
+    },
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "ordinary",
+     "check": {
+      "gone": false,
+      "asked": 8,
+      "missing": 0
+     },
+     "typedIn": []
+    }
+   ],
+   "seen": {
+    "path": "/auto-screen",
+    "text": "Something broke.",
+    "clientRelease": null,
+    "serverRelease": null,
+    "errorScreen": true,
+    "message": null,
+    "stamp": [],
+    "documents": 1,
+    "draft": null,
+    "pending": 0,
+    "console": [
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2)"
+    ],
+    "uncaught": [],
+    "requests": [
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+      "status": "Load request cancelled"
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "fetch",
+      "method": "HEAD",
+      "path": "/_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": 404
+     },
+     {
+      "kind": "script",
+      "method": "GET",
+      "path": "/_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+      "status": "Load request cancelled"
+     }
+    ],
+    "traffic": [
+     "404 script /_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/webpack-220a9e4818a62827.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/main-app-e11e1e8ee46cfc0c.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-1",
+     "404 fetch /_next/static/chunks/app/layout-2f5e65043d465bd8.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-1",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-1",
+     "200 document /auto-screen",
+     "200 script /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2",
+     "200 script /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "404 script /_next/static/chunks/563.8b73a80805167241.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/87c73c54-24122e7b92478d00.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/webpack-2fcda9ee764f1f58.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/18-ad65a9c74c69813a.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/main-app-b9d0bc3600e408dd.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/282-6f5414eb9b74d20c.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/layout-d6c75b67ab6eed0b.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/global-error-f6f91d1ca9a93e2d.js?dpl=lantern-2",
+     "200 fetch /_next/static/chunks/app/auto-screen/page-5fb2e80b06c5185d.js?dpl=lantern-2"
+    ]
+   }
+  }
+ ]
+}

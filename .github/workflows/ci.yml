@@ -1,0 +1,95 @@
+name: ci
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    # Public repos never use self-hosted runners.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22.21.0
+      - run: npm ci --ignore-scripts --legacy-peer-deps
+      - run: npm run typecheck
+      - run: npm test
+      - name: Each safety has a test that fails without it
+        run: npm run test:mutation
+      - run: npm pack --dry-run
+      - name: The README follows the standard
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python3 scripts/readme_check.py
+      # The private blocklist never lives in this repo, so this looks for secrets only.
+      - name: No secrets in the tree
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          rm -rf node_modules dist
+          python3 scripts/scrub.py check . --secrets-only
+
+  # The oldest Node the package allows. jsdom 29 does not start on it, so this job alone takes 26.1.0, and one memory test is
+  # skipped by name (test/unit/node.mjs). `npm test` fails here if the number of skipped tests is not exactly one.
+  unit-node-20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20.9.0
+      - run: npm ci --ignore-scripts --legacy-peer-deps
+      - run: npm install --no-save --ignore-scripts --legacy-peer-deps jsdom@26.1.0
+      - run: npm run typecheck
+      - run: npm test
+
+  matrix:
+    needs: [unit, unit-node-20]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        setup: [n16-turbopack, n16-webpack, n15-turbopack, n15-webpack]
+    env:
+      STALE_TAB_RUN_ROOT: /tmp/next-stale-tab-run
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The branch itself, not GitHub's test merge: each record names the commit it ran on.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22.21.0
+      - run: npm ci --ignore-scripts --legacy-peer-deps
+      - name: Install Next.js, Playwright and the packed library
+        run: node test/harness/install.mjs
+      - name: Install the browsers
+        run: node "$STALE_TAB_RUN_ROOT/tools/node_modules/playwright-core/cli.js" install --with-deps chromium webkit firefox
+      - name: Two builds, one open tab
+        run: node test/matrix/all.mjs ${{ matrix.setup }} new-runs chromium,webkit,firefox
+      # `new-runs` is in no commit, and the matrix refuses to start if it is not empty: only this job's records are in it.
+      - name: Keep the raw runs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: runs-${{ matrix.setup }}
+          path: test/matrix/new-runs
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,7021 @@
+{
+ "setup": "n15-webpack",
+ "next": "15.5.31",
+ "bundler": "webpack",
+ "node": "v22.21.0",
+ "browser": "chromium 161.0.8219.4",
+ "date": "2026-12-31T03:08:47.143Z",
+ "library": {
+  "commit": "4cce48b334883d093afd74b4d759e73aac2ef36e",
+  "edited": false,
+  "packed": "f2914d795a5e43aed9649cf2263e7aa49fa33585e1f4490361a1195a12ae5bf1",
+  "dist": "5d6a6795cce4502666a03db74edd3dedc4729eb1bce66285bcbaadd0ad690bbd"
+ },
+ "runs": [
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js:1:368)\n    at http://127.0.0.1:4346/_next/static/chunks/app",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js:1:368)\n    at http://127.0.0.1:4346/_next/static/chunks/app",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js:1:368)\n    at http://127.0.0.1:4346/_next/static/chunks/app",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/app/desk/page-d1af9d457c2f645f.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "action-only",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"60924e0eddc65e18292dd94fdcfbebeb6e04007f29\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"4010de95dae865719c29a8b5fca9cd3bd4e38fb51d\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "plain",
+   "release": "server-action",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"005b3acf4e10d289fe629416ae3311d254618948fc\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js?dpl",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js?dpl",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js?dpl",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 2
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js?dpl=lantern-1",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1",
+     "status": 404
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js?dpl=lantern-1",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "action-only",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-a2f3b77014b26405.js?dpl=lantern-1:1:41704)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "pinned",
+   "release": "server-action",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js:1:4051)\n    at http://127.0.0.1:4346/_next/static/chunks/ap",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 1,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 1,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 1,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js:1:4051)\n    at http://127.0.0.1:4346/_next/static/chunks/ap",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 2,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 2,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 2,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": null,
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout B with barcode, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "ChunkLoadError: Loading chunk 563 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/563.7b6d4599f2b1819b.js)\n    at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)\n    at http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1211\n    at Array.reduce (<anonymous>)\n    at r.e (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:1190)\n    at b.loadableGenerated.webpack [as loader] (http://127.0.0.1:4346/_next/static/chunks/app/desk/page-b2012c630290d55d.js:1:4051)\n    at http://127.0.0.1:4346/_next/static/chunks/ap",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/563.7b6d4599f2b1819b.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-dynamic",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "chunk",
+     "rule": "chunk-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [
+    {
+     "gone": true,
+     "asked": 11,
+     "missing": 1
+    }
+   ],
+   "second": {
+    "clicked": true,
+    "text": "Fine table B says 10 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "ChunkLoadError",
+     "message": "Loading chunk 577 failed.\n(error: http://127.0.0.1:4346/_next/static/chunks/577.972341f083cf9847.js)",
+     "frame": "at r.f.j (http://127.0.0.1:4346/_next/static/chunks/webpack-f7fae44e94a8f40b.js:1:2905)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": 404
+    },
+    {
+     "kind": "script",
+     "method": "GET",
+     "path": "/_next/static/chunks/577.972341f083cf9847.js",
+     "status": "net::ERR_ABORTED"
+    },
+    {
+     "kind": "fetch",
+     "method": "HEAD",
+     "path": "/_next/static/chunks/webpack-f7fae44e94a8f40b.js",
+     "status": 404
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "lazy-import",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Nothing yet",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters on shelf B, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "uncaught": [
+    {
+     "name": "UnrecognizedActionError",
+     "message": "Server Action \"601395d3aaad1066993b74a3ad856e8593c3cfad0b\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action",
+     "frame": "at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+    }
+   ],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/desk",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "action-only",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-click",
+   "first": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Saved 0 characters, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 3,
+   "cell": "A-server-form",
+   "first": {
+    "clicked": true,
+    "text": "Nothing stamped",
+    "worked": false,
+    "fresh": false,
+    "errorScreen": false,
+    "path": "/stamps",
+    "unreadable": null
+   },
+   "documents": 1,
+   "matched": [
+    {
+     "kind": "action",
+     "rule": "action-name",
+     "outcome": "reloading"
+    }
+   ],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Stamped 12 for shelf B",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "UnrecognizedActionError: Server Action \"401a54a7ec88bd429a73dec5a751e0c792c4156348\" was not found on the server. \nRead more: https://nextjs.org/docs/messages/failed-to-find-server-action\n    at M (http://127.0.0.1:4346/_next/static/chunks/18-855a074e612570b5.js:1:41628)"
+   ],
+   "uncaught": [],
+   "requests": [
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": 404
+    },
+    {
+     "kind": "action",
+     "method": "POST",
+     "path": "/stamps",
+     "status": "net::ERR_ABORTED"
+    }
+   ],
+   "verdict": "seen"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-dynamic",
+   "first": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Slip printer ready, layout A, release 1",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 3,
+   "cell": "B-import",
+   "first": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Fine table A says 6 coins",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  },
+  {
+   "config": "keyed",
+   "release": "server-action",
+   "run": 3,
+   "cell": "F-click",
+   "first": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true,
+    "errorScreen": false,
+    "path": "/desk",
+    "unreadable": null
+   },
+   "documents": 0,
+   "matched": [],
+   "checks": [],
+   "second": {
+    "clicked": true,
+    "text": "Renewed",
+    "worked": true,
+    "fresh": true
+   },
+   "console": [],
+   "uncaught": [],
+   "requests": [],
+   "verdict": "no-failure"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+next-stale-tab  ·  You deployed. What about the tab already open?
+
+╭─ WITHOUT IT ──────────────────────╮
+│ ✗ Tab still runs the old version  │
+│ ✗ A click asks for code now gone  │
+│ ✗ They see an error, or nothing   │
+╰───────────────────────────────────╯
+                  │
+                  ▼
+╭─ NOTICES, RELOADS ONCE ───────────╮
+│ • Sees the error a deploy causes  │
+│ • Checks the old version is gone  │
+│ • Reloads the tab one time        │
+╰───────────────────────────────────╯
+                  │
+                  ▼
+╭─ WITH IT ─────────────────────────╮
+│ ✓ Now on the new version          │
+│ ✓ Waits if it sees typed text     │
+│ ✓ Other errors are left alone     │
+╰───────────────────────────────────╯
