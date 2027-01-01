@@ -1,0 +1,8 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "next-stale-tab",
+  "description": "For self-hosted Next.js apps: when a deploy breaks an open tab, this reloads it once, and waits when it sees text on the page.",
+  "folders": [],
+  "excludeFolders": ["test"],
+  "excludeFiles": ["CHANGELOG.md", "NEWS.md"]
+}
