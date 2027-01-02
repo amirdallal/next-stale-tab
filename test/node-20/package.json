@@ -1,0 +1,8 @@
+{
+  "name": "next-stale-tab-node-20-tools",
+  "private": true,
+  "description": "The jsdom the unit tests use on Node 20.9, with a lockfile of its own so CI installs it with npm ci.",
+  "dependencies": {
+    "jsdom": "26.1.0"
+  }
+}

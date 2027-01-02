@@ -54,7 +54,10 @@ jobs:
         with:
           node-version: 20.9.0
       - run: npm ci --ignore-scripts --legacy-peer-deps
-      - run: npm install --no-save --ignore-scripts --legacy-peer-deps jsdom@26.1.0
+      # jsdom 26.1.0 comes from its own lockfile (test/node-20), so every package in it is pinned by hash. The link puts it
+      # where the tests look; Node follows the link, so jsdom finds its own dependencies beside it.
+      - run: npm ci --ignore-scripts --prefix test/node-20
+      - run: rm -rf node_modules/jsdom && ln -s "$PWD/test/node-20/node_modules/jsdom" node_modules/jsdom
       - run: npm run typecheck
       - run: npm test
 
